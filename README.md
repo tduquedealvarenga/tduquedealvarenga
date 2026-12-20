@@ -28,6 +28,7 @@ Este GitHub é meu laboratório de construção, experimentação e aprendizado 
 **Desenvolvimento e dados**
 
 <p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-315BCE?style=flat-square&amp;logo=typescript&amp;logoColor=F1EFE9" />
   <img alt="HTML" src="https://img.shields.io/badge/HTML-315BCE?style=flat-square&amp;logo=html5&amp;logoColor=F1EFE9" />
   <img alt="CSS" src="https://img.shields.io/badge/CSS-315BCE?style=flat-square&amp;logo=css&amp;logoColor=F1EFE9" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-315BCE?style=flat-square&amp;logo=javascript&amp;logoColor=F1EFE9" />
@@ -73,7 +74,7 @@ As tecnologias acima representam repertório e áreas de prática ou interesse; 
 ## Pensamento sistêmico em prática
 
 <p align="center">
-  <img src="assets/systems-flow.svg" width="100%" alt="Um ciclo de melhoria: contexto, construção e evidência, realimentado pelo aprendizado."/>
+  <img src="assets/systems-thinking-flow.svg" width="100%" alt="Um ciclo de melhoria: contexto, construção e evidência, realimentado pelo aprendizado."/>
 </p>
 
 Compreender o problema antes de escolher a tecnologia. Estruturar relações, requisitos, riscos e critérios. Construir e testar de modo incremental. Avaliar resultados e evoluir quando a melhoria realmente gera valor.

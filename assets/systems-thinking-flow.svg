@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="306" viewBox="0 0 800 306" role="img" aria-label="Do problema à evidência: contexto, construção, evidência e ciclo de aprendizado.">
+<title>Do problema à evidência</title><desc>Contexto, construção e evidência conectados por um caminho azul entre os ícones e um retorno terracota abaixo. O aprendizado realimenta o contexto.</desc>
+<defs><style>text{font-family:Lato,Arial,sans-serif;font-weight:400;fill:#17212B}.flow{fill:none;stroke-linecap:round;stroke-width:3;stroke-dasharray:5 12;animation:flow 13s linear infinite}@keyframes flow{to{stroke-dashoffset:-170}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style></defs>
+<rect width="800" height="306" rx="14" fill="#F1EFE9"/>
+<text x="34" y="42" font-size="24">Do problema à evidência</text>
+<g fill="none" stroke-linecap="round"><path d="M164 163 C236 163 297 204 369 163 M431 163 C503 163 564 204 636 163" stroke="#315BCE" stroke-width="2" opacity=".55"/><path class="flow" d="M164 163 C236 163 297 204 369 163 M431 163 C503 163 564 204 636 163" stroke="#315BCE"/>
+<path d="M667 194 C667 269 133 269 133 194" stroke="#D56A45" stroke-width="2" opacity=".75"/><path class="flow" d="M667 194 C667 269 133 269 133 194" stroke="#D56A45"/><path d="M126 203 L133 194 L140 203" stroke="#D56A45" stroke-width="2.5" stroke-linejoin="round"/></g>
+<g><circle cx="133" cy="163" r="31" fill="#315BCE"/><path d="M120 164 L129 174 L147 150" fill="none" stroke="#F1EFE9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="133" y="99" text-anchor="middle" font-size="22">Contexto</text><text x="133" y="122" text-anchor="middle" font-size="15">pessoas · necessidades</text></g>
+<g><circle cx="400" cy="163" r="31" fill="#527C70"/><path d="M382 163 H418 M400 145 V181 M388 151 L412 175 M388 175 L412 151" fill="none" stroke="#F1EFE9" stroke-width="2.8" stroke-linecap="round"/><text x="400" y="99" text-anchor="middle" font-size="22">Construção</text><text x="400" y="122" text-anchor="middle" font-size="15">processos · tecnologia</text></g>
+<g><circle cx="667" cy="163" r="31" fill="#D56A45"/><path d="M651 174 V166 M660 174 V158 M669 174 V150 M678 174 V143" fill="none" stroke="#17212B" stroke-width="3.5" stroke-linecap="round"/><text x="667" y="99" text-anchor="middle" font-size="22">Evidência</text><text x="667" y="122" text-anchor="middle" font-size="15">métricas · validação</text></g>
+<text x="400" y="285" text-anchor="middle" font-size="19">Aprender e evoluir</text>
+</svg>
