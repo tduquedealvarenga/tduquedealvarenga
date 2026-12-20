@@ -14,14 +14,14 @@ Este GitHub é meu laboratório de construção, experimentação e aprendizado 
 ## GitHub em movimento
 
 <p align="center">
-  <a href="https://github.com/tduquedealvarenga#year-list-container"><img src="https://streak-stats.demolab.com/?user=tduquedealvarenga&amp;hide_border=true&amp;border_radius=12&amp;background=17212B&amp;ring=D56A45&amp;fire=D56A45&amp;currStreakNum=F1EFE9&amp;currStreakLabel=F1EFE9&amp;sideNums=F1EFE9&amp;sideLabels=F1EFE9&amp;dates=F1EFE9&amp;stroke=527C70&amp;locale=pt_BR" width="100%" alt="Contribuições totais, sequência atual e maior sequência de contribuições" /></a>
+  <a href="https://github.com/tduquedealvarenga?tab=overview"><img src="https://streak-stats.demolab.com/?user=tduquedealvarenga&amp;hide_border=true&amp;border_radius=12&amp;background=17212B&amp;ring=D56A45&amp;fire=D56A45&amp;currStreakNum=F1EFE9&amp;currStreakLabel=F1EFE9&amp;sideNums=F1EFE9&amp;sideLabels=F1EFE9&amp;dates=F1EFE9&amp;stroke=527C70&amp;locale=pt_BR" width="100%" alt="Contribuições totais, sequência atual e maior sequência de contribuições" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/tduquedealvarenga"><img src="https://github-readme-activity-graph.vercel.app/graph?username=tduquedealvarenga&amp;bg_color=17212B&amp;color=F1EFE9&amp;line=527C70&amp;point=D56A45&amp;area=true&amp;area_color=315BCE&amp;hide_border=true&amp;radius=12&amp;custom_title=Atividade%20recente%20no%20GitHub&amp;days=30" width="100%" alt="Gráfico dos últimos 30 dias de contribuições no GitHub" /></a>
+  <a href="https://github.com/tduquedealvarenga?tab=overview"><img src="assets/activity-snapshot.svg" width="100%" alt="Contribuições diárias nos 30 dias consultados em 20 de dezembro de 2026" /></a>
 </p>
 
-[Consultar atividade diretamente no GitHub](https://github.com/tduquedealvarenga?tab=overview). Os painéis acima usam dados exibidos por serviços públicos de estatísticas de perfil; podem ter diferenças de atualização em relação à plataforma.
+[Consultar atividade diretamente no GitHub](https://github.com/tduquedealvarenga?tab=overview). O painel de sequência é atualizado por um serviço público de estatísticas de perfil. O gráfico abaixo dele é um retrato datado do calendário do GitHub.
 
 ## Engenharia, tecnologia e ferramentas
 
