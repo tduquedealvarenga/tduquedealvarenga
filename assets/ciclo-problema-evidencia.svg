@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="310" viewBox="0 0 800 310" role="img" aria-labelledby="title desc">
+<title id="title">Do problema à evidência</title>
+<desc id="desc">Ciclo contínuo de quatro etapas: Contexto, Construção, Evidência, Aprender e evoluir. As conexões grafite formam um percurso fechado.</desc>
+<style>text{font-family:Lato,Arial,sans-serif;font-weight:400;fill:#17212B;text-anchor:middle}</style>
+<rect width="800" height="310" rx="14" fill="#F1EFE9"/>
+<g fill="none" stroke="#17212B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M135 109 H665 C756 109 756 229 665 229 H135 C44 229 44 109 135 109 Z"/>
+  <path d="M261 103 L269 109 L261 115 M531 103 L539 109 L531 115 M539 223 L531 229 L539 235 M269 223 L261 229 L269 235"/>
+</g>
+<g>
+  <text x="135" y="39" font-size="23">Contexto</text><text x="135" y="60" font-size="15">pessoas · necessidades</text>
+  <circle cx="135" cy="109" r="31" fill="#315BCE"/>
+  <path d="M122 110 L131 120 L149 96" fill="none" stroke="#F1EFE9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g>
+  <text x="400" y="39" font-size="23">Construção</text><text x="400" y="60" font-size="15">processos · tecnologia</text>
+  <circle cx="400" cy="109" r="31" fill="#527C70"/>
+  <path d="M382 109 H418 M400 91 V127 M388 97 L412 121 M388 121 L412 97" fill="none" stroke="#F1EFE9" stroke-width="2.8" stroke-linecap="round"/>
+</g>
+<g>
+  <text x="665" y="39" font-size="23">Evidência</text><text x="665" y="60" font-size="15">métricas · validação</text>
+  <circle cx="665" cy="109" r="31" fill="#D56A45"/>
+  <path d="M649 120 V112 M658 120 V104 M667 120 V96 M676 120 V88" fill="none" stroke="#17212B" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+<g>
+  <circle cx="400" cy="229" r="27" fill="#17212B"/>
+  <path d="M387 228 A13 13 0 0 1 410 220 L414 226 M414 218 V226 H406 M413 230 A13 13 0 0 1 390 238 L386 232 M386 240 V232 H394" fill="none" stroke="#F1EFE9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="286" font-size="22">Aprender e evoluir</text>
+</g>
+</svg>
